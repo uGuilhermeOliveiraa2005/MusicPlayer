@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# Editor
+.vscode/
+.idea/
+
+# Debug/Temp files
+debug_flet*.py
+*.log

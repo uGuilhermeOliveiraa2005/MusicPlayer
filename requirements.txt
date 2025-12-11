@@ -1,0 +1,8 @@
+flet
+yt-dlp
+spotipy
+requests
+beautifulsoup4
+ffmpeg-python
+python-vlc
+supabase
